@@ -1,0 +1,80 @@
+{
+  "title": "GitHub \u00b7 Change is constant. GitHub keeps you ahead. \u00b7 GitHub",
+  "meta_title": "GitHub \u00b7 Change is constant. GitHub keeps you ahead. \u00b7 GitHub",
+  "meta_description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+  "canonical": "https://github.com",
+  "og_tags": {
+    "og:image": "https://images.ctfassets.net/8aevphvgewt8/4pe4eOtUJ0ARpZRE4fNekf/f52b1f9c52f059a33170229883731ed0/GH-Homepage-Universe-img.png",
+    "og:image:alt": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity.",
+    "og:site_name": "GitHub",
+    "og:type": "object",
+    "og:title": "GitHub \u00b7 Change is constant. GitHub keeps you ahead.",
+    "og:url": "https://github.com/",
+    "og:description": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity."
+  },
+  "headings": {
+    "h1": [
+      "Search code, repositories, users, issues, pull requests...",
+      "Provide feedback",
+      "Saved searches",
+      "The future of building happens together"
+    ],
+    "h2": [
+      "Navigation Menu",
+      "Use saved searches to filter your results more quickly",
+      "GitHub features",
+      "GitHub customers",
+      "Accelerate your entire workflow",
+      "Built-in application security where found means fixed",
+      "Work together, achieve more",
+      "From startups to enterprises, GitHub scales with teams of any size in any industry.",
+      "Millions of developers and businesses call GitHub home",
+      "Footnotes"
+    ],
+    "h3": [
+      "Explore",
+      "Your AI partner everywhere. Copilot is ready to work with you at each step of the software development lifecycle.",
+      "Automate your path to production",
+      "Code instantly from anywhere",
+      "Keep momentum on the go",
+      "Shape your toolchain",
+      "Apply fixes in seconds. Spend less time debugging and more time building features with Copilot Autofix.",
+      "Plan with clarity. Organize everything from high-level roadmaps to everyday tasks.",
+      "Keep track of your tasks",
+      "Share ideas and ask questions"
+    ]
+  },
+  "word_count": 2846,
+  "has_schema": false,
+  "has_viewport": true,
+  "scripts_count": 67,
+  "css_count": 36,
+  "images_count": 24,
+  "images_missing_alt": 17,
+  "semantic_tags_count": {
+    "header": 5,
+    "nav": 7,
+    "main": 1,
+    "article": 0,
+    "section": 11,
+    "aside": 0,
+    "footer": 1
+  },
+  "is_https": true,
+  "internal_links_count": 97,
+  "blocked_detected": false,
+  "block_reason": "Content Sanity Check Failed (Low Entropy)",
+  "hydration_completed": false,
+  "dom_size": 595150,
+  "rendered_content_size": 595150,
+  "extraction_duration": 24.99,
+  "browser_engine": "chromium_stealth",
+  "extraction_method": "chromium_stealth",
+  "retries": 1,
+  "js_execution_status": "partial",
+  "site_type": "landing_page",
+  "confidence_score": 40,
+  "scrape_confidence": "medium",
+  "partial_analysis": false,
+  "screenshot_path": "/storage/screenshots/github.com_1779022254.png"
+}

@@ -1,0 +1,11 @@
+{
+    "css.lint.unknownAtRules": "ignore",
+    "python.defaultInterpreterPath": ".\\venv\\Scripts\\python.exe",
+    "python.analysis.include": [
+        "backend"
+    ],
+    "python.analysis.exclude": [
+        "**/pyrefly_virtual/**",
+        "**/__pycache__"
+    ]
+}

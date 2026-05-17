@@ -1,0 +1,76 @@
+{
+  "title": "React",
+  "meta_title": "React",
+  "meta_description": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
+  "canonical": "https://react.dev/",
+  "og_tags": {
+    "og:type": "website",
+    "og:url": "https://react.dev/",
+    "og:title": "React",
+    "og:description": "React is the library for web and native user interfaces. Build user interfaces out of individual pieces called components written in JavaScript. React is designed to let you seamlessly combine components written by independent people, teams, and organizations.",
+    "og:image": "https://react.dev/images/og-home.png"
+  },
+  "headings": {
+    "h1": [
+      "React",
+      "React Videos"
+    ],
+    "h2": [
+      "Create user interfaces from components",
+      "Write components with code and markup",
+      "3 Videos",
+      "Add interactivity wherever you need it",
+      "5 Videos",
+      "Go full-stack with a framework",
+      "19 Videos",
+      "Use the best from every platform",
+      "Upgrade when the future is ready",
+      "The React Foundation: A New Home for React Hosted by the Linux Foundation"
+    ],
+    "h3": [
+      "Video.js",
+      "My video",
+      "VideoList.js",
+      "First video",
+      "Second video",
+      "Third video",
+      "SearchableVideoList.js",
+      "React: The Documentary",
+      "Rethinking Best Practices",
+      "Introducing React Native"
+    ]
+  },
+  "word_count": 7218,
+  "has_schema": false,
+  "has_viewport": true,
+  "scripts_count": 15,
+  "css_count": 1,
+  "images_count": 43,
+  "images_missing_alt": 24,
+  "semantic_tags_count": {
+    "header": 0,
+    "nav": 1,
+    "main": 1,
+    "article": 1,
+    "section": 3,
+    "aside": 0,
+    "footer": 1
+  },
+  "is_https": true,
+  "internal_links_count": 23,
+  "blocked_detected": false,
+  "block_reason": "Content Sanity Check Failed (Low Entropy)",
+  "hydration_completed": false,
+  "dom_size": 272586,
+  "rendered_content_size": 272586,
+  "extraction_duration": 22.82,
+  "browser_engine": "chromium_stealth",
+  "extraction_method": "chromium_stealth",
+  "retries": 1,
+  "js_execution_status": "partial",
+  "site_type": "ssr_application",
+  "confidence_score": 40,
+  "scrape_confidence": "medium",
+  "partial_analysis": false,
+  "screenshot_path": "/storage/screenshots/react.dev_1779020187.png"
+}

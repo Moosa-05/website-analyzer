@@ -1,0 +1,71 @@
+{
+  "title": "Welcome to Python.org",
+  "meta_title": "Welcome to Python.org",
+  "meta_description": "The official home of the Python Programming Language",
+  "canonical": null,
+  "og_tags": {
+    "og:type": "website",
+    "og:site_name": "Python.org",
+    "og:title": "Welcome to Python.org",
+    "og:description": "The official home of the Python Programming Language",
+    "og:image": "https://www.python.org/static/opengraph-icon-200x200.png",
+    "og:image:secure_url": "https://www.python.org/static/opengraph-icon-200x200.png",
+    "og:url": "https://www.python.org/"
+  },
+  "headings": {
+    "h1": [
+      "Intuitive Interpretation",
+      "Compound Data Types",
+      "All the Flow You\u2019d Expect",
+      "Functions Defined",
+      "Quick & Easy to Learn"
+    ],
+    "h2": [
+      "Get Started",
+      "Download",
+      "Docs",
+      "Jobs",
+      "Latest News",
+      "Upcoming Events",
+      "Success Stories",
+      "Use Python for\u2026",
+      ">>> Python Software Foundation"
+    ],
+    "h3": [
+      "Python Source"
+    ]
+  },
+  "word_count": 1723,
+  "has_schema": true,
+  "has_viewport": true,
+  "scripts_count": 11,
+  "css_count": 4,
+  "images_count": 1,
+  "images_missing_alt": 0,
+  "semantic_tags_count": {
+    "header": 1,
+    "nav": 2,
+    "main": 0,
+    "article": 0,
+    "section": 1,
+    "aside": 0,
+    "footer": 1
+  },
+  "is_https": true,
+  "internal_links_count": 100,
+  "blocked_detected": false,
+  "block_reason": "Content Sanity Check Failed (Low Entropy)",
+  "hydration_completed": false,
+  "dom_size": 68052,
+  "rendered_content_size": 68052,
+  "extraction_duration": 26.84,
+  "browser_engine": "chromium_stealth",
+  "extraction_method": "chromium_stealth",
+  "retries": 1,
+  "js_execution_status": "partial",
+  "site_type": "landing_page",
+  "confidence_score": 40,
+  "scrape_confidence": "medium",
+  "partial_analysis": false,
+  "screenshot_path": "/storage/screenshots/python.org_1779022455.png"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Example Domain",
+  "meta_title": "Example Domain",
+  "meta_description": null,
+  "canonical": null,
+  "og_tags": {},
+  "headings": {
+    "h1": [
+      "Example Domain"
+    ],
+    "h2": [],
+    "h3": []
+  },
+  "word_count": 36,
+  "has_schema": false,
+  "has_viewport": true,
+  "scripts_count": 0,
+  "css_count": 0,
+  "images_count": 0,
+  "images_missing_alt": 0,
+  "semantic_tags_count": {
+    "header": 0,
+    "nav": 0,
+    "main": 0,
+    "article": 0,
+    "section": 0,
+    "aside": 0,
+    "footer": 0
+  },
+  "is_https": true,
+  "internal_links_count": 0,
+  "blocked_detected": false,
+  "block_reason": "None",
+  "hydration_completed": false,
+  "dom_size": 528,
+  "rendered_content_size": 528,
+  "extraction_duration": 16.58,
+  "browser_engine": "chromium_stealth",
+  "extraction_method": "chromium_stealth",
+  "retries": 1,
+  "js_execution_status": "partial",
+  "site_type": "landing_page",
+  "confidence_score": 30,
+  "scrape_confidence": "low",
+  "partial_analysis": true,
+  "screenshot_path": "/storage/screenshots/example.com_1779020181.png"
+}

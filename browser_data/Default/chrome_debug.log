@@ -1,0 +1,16 @@
+[0517/175349.590:WARNING:content\browser\btm\btm_database.cc:128] Failed to initialize the DIPS SQLite database.
+[0517/175349.612:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: Access is denied. (0x5)
+[0517/175349.612:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[0517/175349.612:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[0517/175349.613:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: Access is denied. (0x5)
+[0517/175349.613:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[0517/175349.613:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[0517/175349.632:ERROR:net\disk_cache\cache_util_win.cc:25] Unable to move the cache: Access is denied. (0x5)
+[0517/175349.632:ERROR:net\disk_cache\disk_cache.cc:284] Unable to create cache
+[0517/175349.632:ERROR:gpu\ipc\host\gpu_disk_cache.cc:737] Gpu Cache Creation failed: -2
+[0517/175351.609:WARNING:components\leveldb_proto\internal\leveldb_database.cc:124] Unable to open C:\Users\muham\Desktop\Website-Analyzer\browser_data\Default\shared_proto_db\metadata: IO error: C:\Users\muham\Desktop\Website-Analyzer\browser_data\Default\shared_proto_db\metadata/LOCK: Access denied. (ChromeMethodBFE: 15::LockFile::5)
+[0517/175353.143:INFO:CONSOLE:1] "Uncaught (in promise) Error: No ad placements found.", source: https://media.ethicalads.io/media/client/v1.4.0/ethicalads.min.js (1)
+[0517/175353.628:WARNING:components\leveldb_proto\internal\leveldb_database.cc:124] Unable to open C:\Users\muham\Desktop\Website-Analyzer\browser_data\Default\shared_proto_db\metadata: IO error: C:\Users\muham\Desktop\Website-Analyzer\browser_data\Default\shared_proto_db\metadata/LOCK: Access denied. (ChromeMethodBFE: 15::LockFile::5)
+[0517/175355.652:WARNING:components\leveldb_proto\internal\leveldb_database.cc:124] Unable to open C:\Users\muham\Desktop\Website-Analyzer\browser_data\Default\shared_proto_db\metadata: IO error: C:\Users\muham\Desktop\Website-Analyzer\browser_data\Default\shared_proto_db\metadata/LOCK: Access denied. (ChromeMethodBFE: 15::LockFile::5)
+[0517/175356.193:INFO:CONSOLE:1] "Uncaught (in promise) Error: No ad placements found.", source: https://media.ethicalads.io/media/client/v1.4.0/ethicalads.min.js (1)
+[0517/175357.673:WARNING:components\leveldb_proto\internal\leveldb_database.cc:124] Unable to open C:\Users\muham\Desktop\Website-Analyzer\browser_data\Default\shared_proto_db\metadata: IO error: C:\Users\muham\Desktop\Website-Analyzer\browser_data\Default\shared_proto_db\metadata/LOCK: Access denied. (ChromeMethodBFE: 15::LockFile::5)
